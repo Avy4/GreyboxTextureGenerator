@@ -9,7 +9,7 @@ This project requires Python 3 and the [Pillow](https://python-pillow.org) image
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com](https://github.com/Avy4/GreyboxTextureGenerator.git)
+   git clone https://github.com/Avy4/GreyboxTextureGenerator.git
    cd GreyboxTextureGenerator
    ```
 
