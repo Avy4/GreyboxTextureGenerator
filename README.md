@@ -18,3 +18,5 @@ This project requires Python 3 and the [Pillow](https://python-pillow.org) image
    ```bash
    pip install Pillow
    ```
+3. **Usage:**
+   Open the main.py file directly and set the color_palette_name (output folder name) and hex_codes (color palette object).
